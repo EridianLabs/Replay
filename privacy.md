@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: November 2025_
+_Last updated: September 2026_
 
 Replay ("the App") is an iOS application that enables users to import, view, and organise their personal Instagram Data Archive entirely offline. This Privacy Policy explains how Replay handles data.
 
@@ -36,6 +36,10 @@ CloudKit data is:
 ### 1.3 Diagnostics (Optional)
 
 If enabled, Apple may provide anonymised crash logs. Replay does not send or store diagnostic data directly.
+
+### 1.4 Website archive preview
+
+The optional browser preview on this website reads an Instagram ZIP you choose, entirely in your browser. The file is not uploaded to Eridian Labs. Direct messages in the archive are skipped. The preview loads the JSZip library from a public CDN to open the ZIP locally.
 
 ## 2. How Your Data Is Used
 

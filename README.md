@@ -1,27 +1,31 @@
 # Replay
 
-Replay is an iOS app that lets you import, view, and preserve your full Instagram archive — posts, stories, videos, and moments — entirely offline, privately, and beautifully organised.
-
-## 📄 Legal & Documentation
-
-This repository contains the public web page and legal documentation for Replay:
-
-- **Web Page:** [index.html](./index.html) - Landing page for the Replay app
-- **Privacy Policy:** [privacy.md](./privacy.md) - Privacy policy and data handling information
-- **Terms of Service:** [terms.md](./terms.md) - Terms of service and usage agreement
+Replay is an iOS app that lets you import, view, and preserve your Instagram archive — posts, stories, videos, and moments — entirely offline, privately, and organised as a timeline.
 
 ## 🌐 Website
 
-The web page is hosted via GitHub Pages at: https://eridianlabs.github.io/Replay/
+Public site (GitHub Pages): https://eridianlabs.github.io/Replay/
 
-## 📬 Support
+- [Home](./index.html) — App Store download
+- [Export guide](./guide/index.html) — How to download your Instagram archive
+- [Browser preview](./preview/index.html) — Open the ZIP locally in your browser (nothing uploaded)
+- [Privacy Policy](./privacy.html)
+- [Terms of Service](./terms.html)
 
-For support inquiries, please contact: support@eridianlabs.org
+The browser preview parses Instagram JSON exports in your tab. Direct messages are skipped. Large archives should be opened in the iPhone app.
 
 ## 📱 App Store
 
-Download Replay on the App Store: [Replay Studio](https://apps.apple.com/app/replay-studio/id6755855126)
+[Replay – Social Media Archive](https://apps.apple.com/app/id6755855126) (free, iOS 18.4+)
 
----
+Replay+ iCloud backup, if you turn it on, is billed through Apple.
 
-Thanks for checking out Replay!
+## 📬 Support
+
+support@eridianlabs.org
+
+## Tests
+
+```bash
+node test-archive-parser.js
+```
