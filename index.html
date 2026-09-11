@@ -3,126 +3,182 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Replay Studio - Your Instagram memories. Reimagined. Stored offline. Always yours.">
-    <meta name="keywords" content="Instagram, archive, offline, memories, iOS, app">
-    
-    <!-- Social Preview Meta Tags -->
-    <meta property="og:title" content="Replay Studio - Your Instagram Memories. Reimagined.">
-    <meta property="og:description" content="Import, view, and organize your Instagram Data Archive entirely offline. Your memories, always yours.">
+    <title>Replay Studio — Open your Instagram archive offline</title>
+    <meta name="description" content="Import Instagram’s official data download on iPhone. Browse posts, stories, and videos offline. No login, no upload. Free app from Eridian Labs.">
+    <meta name="keywords" content="Instagram archive, Instagram data download, view Instagram export, offline Instagram photos, iOS">
+    <link rel="canonical" href="https://eridianlabs.github.io/Replay/">
+
+    <meta property="og:title" content="Replay Studio — Your Instagram archive, offline">
+    <meta property="og:description" content="Import Instagram’s official ZIP. View posts, stories, and videos on your iPhone. Nothing leaves the device unless you enable Replay+.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://eridianlabs.github.io/Replay/">
-    <meta property="og:image" content="https://eridianlabs.github.io/Replay/appstore.png">
-    
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Replay Studio - Your Instagram Memories. Reimagined.">
-    <meta name="twitter:description" content="Import, view, and organize your Instagram Data Archive entirely offline.">
-    <meta name="twitter:image" content="https://eridianlabs.github.io/Replay/appstore.png">
-    
-    <title>Replay Studio - Your Instagram Memories. Reimagined.</title>
-    
-    <link rel="icon" type="image/png" href="assets/favicon.png?v=2">
+    <meta property="og:image" content="https://eridianlabs.github.io/Replay/assets/replay-icon.png">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Replay Studio — Your Instagram archive, offline">
+    <meta name="twitter:description" content="Import Instagram’s official data download. No login. No tracking.">
+    <meta name="twitter:image" content="https://eridianlabs.github.io/Replay/assets/replay-icon.png">
+    <meta name="apple-itunes-app" content="app-id=6755855126">
+    <meta name="theme-color" content="#1976D2">
+
+    <link rel="icon" type="image/png" href="assets/favicon.png?v=3">
     <link rel="stylesheet" href="assets/style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Replay Studio",
+      "applicationCategory": "PhotoApplication",
+      "operatingSystem": "iOS 18.4+",
+      "description": "Import Instagram’s official data archive and browse posts, stories, and videos offline on iPhone.",
+      "url": "https://eridianlabs.github.io/Replay/",
+      "downloadUrl": "https://apps.apple.com/app/id6755855126",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@type": "Organization", "name": "Eridian Labs Ltd" }
+    }
+    </script>
 </head>
 <body>
     <nav class="navbar">
         <div class="nav-container">
-            <a href="index.html" class="nav-logo">
-                <img src="assets/replay-icon.png?v=2" alt="Replay Studio" class="nav-icon">
+            <a href="./" class="nav-logo">
+                <img src="assets/replay-icon.png?v=3" alt="Replay Studio" class="nav-icon">
                 <span class="nav-logo-text">Replay Studio</span>
             </a>
             <div class="nav-links">
-                <a href="index.html" class="nav-link active">Home</a>
-                <a href="privacy.html" class="nav-link">Privacy Policy</a>
-                <a href="terms.html" class="nav-link">Terms of Service</a>
+                <a href="./" class="nav-link active">Home</a>
+                <a href="guide/" class="nav-link">Export</a>
+                <a href="preview/" class="nav-link">Preview</a>
+                <a href="privacy.html" class="nav-link">Privacy</a>
             </div>
         </div>
     </nav>
-    
+
     <header>
         <div class="hero-content">
-            <img src="assets/replay-icon.png?v=2" alt="Replay Studio icon" class="app-icon">
-            <h1>Replay Studio</h1>
-            <p class="tagline">Your Instagram memories. Reimagined. Stored offline. Always yours.</p>
+            <img src="assets/replay-icon.png?v=3" alt="Replay Studio icon" class="app-icon">
+            <h1>Your Instagram archive, on your iPhone</h1>
+            <p class="tagline">Import the ZIP Instagram already lets you download. Scroll years of posts, stories, and videos offline. No Instagram login. No upload.</p>
+            <div class="hero-actions">
+                <a href="https://apps.apple.com/app/id6755855126" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Get the free iOS app</a>
+                <a href="preview/" class="btn btn-secondary">Preview a ZIP in the browser</a>
+            </div>
+            <p class="hero-note">Requires iOS 18.4+. Not affiliated with Instagram or Meta.</p>
         </div>
     </header>
-    
+
     <main>
+        <section class="how-section">
+            <h2 class="section-title">Three steps</h2>
+            <p class="section-subtitle">Replay never asks for your Instagram password. It only opens the archive you export from Accounts Center.</p>
+            <div class="how-grid">
+                <article class="how-card">
+                    <span class="how-num">1</span>
+                    <h3>Export from Instagram</h3>
+                    <p>Accounts Center → Export your information → Export to device. Choose JSON and include posts and stories.</p>
+                    <a href="guide/">Full export guide</a>
+                </article>
+                <article class="how-card">
+                    <span class="how-num">2</span>
+                    <h3>Open the ZIP</h3>
+                    <p>Import it in Replay on iPhone, or drop it into the browser preview on this site. The file stays on your device.</p>
+                    <a href="preview/">Try the browser preview</a>
+                </article>
+                <article class="how-card">
+                    <span class="how-num">3</span>
+                    <h3>Keep the years</h3>
+                    <p>Browse a timeline, search captions, and optionally back up to your own iCloud with Replay+ through Apple.</p>
+                </article>
+            </div>
+        </section>
+
         <section class="features-section">
-            <h2 class="section-title">Features</h2>
-            <p class="section-subtitle">Everything you need to rediscover your Instagram memories</p>
+            <h2 class="section-title">Built for the official dump</h2>
+            <p class="section-subtitle">The same ZIP people download before they delete an account, switch phones, or want a private copy.</p>
             <div class="features">
                 <div class="feature-card">
                     <div class="feature-icon">📦</div>
-                    <h3 class="feature-title">Import Your Archive</h3>
-                    <p class="feature-description">Import your full Instagram Data Archive ZIP file and access all your memories locally on your device.</p>
+                    <h3 class="feature-title">Instagram ZIP import</h3>
+                    <p class="feature-description">Open the archive Meta prepares for you. Replay does not scrape Instagram or need a session cookie.</p>
                 </div>
-                
                 <div class="feature-card">
                     <div class="feature-icon">📅</div>
-                    <h3 class="feature-title">Beautiful Timeline</h3>
-                    <p class="feature-description">Browse your posts, videos, and stories in a beautiful, intuitive timeline interface designed for memories.</p>
+                    <h3 class="feature-title">Timeline, not a folder dump</h3>
+                    <p class="feature-description">Posts, stories, and videos in date order, with captions, on a phone you already carry.</p>
                 </div>
-                
                 <div class="feature-card">
                     <div class="feature-icon">📱</div>
-                    <h3 class="feature-title">Offline Access</h3>
-                    <p class="feature-description">All your content is stored locally. Access your memories anytime, anywhere, without an internet connection.</p>
+                    <h3 class="feature-title">Works offline</h3>
+                    <p class="feature-description">After import, your memories stay on the iPhone. Airplanes, deleted accounts, dead links — still there.</p>
                 </div>
-                
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3 class="feature-title">Search on device</h3>
+                    <p class="feature-description">Find a caption, a year, or a media type without sending the archive to a server.</p>
+                </div>
                 <div class="feature-card">
                     <div class="feature-icon">☁️</div>
                     <h3 class="feature-title">Replay+</h3>
-                    <p class="feature-description">Optional CloudKit backup and premium features to keep your memories safe and enhance your experience.</p>
+                    <p class="feature-description">Optional private iCloud backup via CloudKit. If you subscribe, Apple handles billing. We cannot read that backup.</p>
                 </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">🔍</div>
-                    <h3 class="feature-title">Smart Search</h3>
-                    <p class="feature-description">Instantly browse your archive by captions, dates, and media types with fast local indexing.</p>
-                </div>
-                
                 <div class="feature-card">
                     <div class="feature-icon">🔒</div>
-                    <h3 class="feature-title">Complete Privacy</h3>
-                    <p class="feature-description">Replay never sends data to external servers. Your content stays entirely on your device unless you enable Replay+ iCloud backup.</p>
+                    <h3 class="feature-title">Privacy by default</h3>
+                    <p class="feature-description">No ads SDK. No analytics package. The browser preview never uploads the ZIP either.</p>
                 </div>
             </div>
         </section>
-        
+
         <section class="app-preview">
-            <h2 class="section-title">See Replay in Action</h2>
-            <p class="section-subtitle">Experience your Instagram memories in a whole new way</p>
-            <div class="preview-container">
-                <div class="preview-box">
-                    <h3>App Preview Coming Soon</h3>
-                    <p>Beautiful screenshots of Replay in action</p>
+            <h2 class="section-title">What you get back</h2>
+            <p class="section-subtitle">A private copy of the years Instagram already let you take with you.</p>
+            <div class="phone-stage">
+                <div class="phone">
+                    <div class="phone-screen">
+                        <p class="phone-label">Your archive</p>
+                        <article class="phone-row"><span>Summer 2024</span><small>Stories + posts</small></article>
+                        <article class="phone-row"><span>New Year</span><small>Caption search</small></article>
+                        <article class="phone-row"><span>Old camera roll</span><small>Offline on device</small></article>
+                    </div>
                 </div>
-                <div class="preview-box">
-                    <h3>App Preview Coming Soon</h3>
-                    <p>Beautiful screenshots of Replay in action</p>
+                <div class="phone-copy">
+                    <h3>Free to download</h3>
+                    <p>Replay Studio is free on the App Store. Use it to keep a copy before you deactivate an account, or to browse an export you already requested.</p>
+                    <p>Replay+ is optional and only if you want iCloud backup. There is no fake “coming soon” gallery here — the product is the import.</p>
+                    <a class="btn btn-primary" href="https://apps.apple.com/app/id6755855126" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
                 </div>
             </div>
         </section>
-        
-        <section class="buttons-section">
-            <div class="buttons buttons-primary">
-                <a href="https://apps.apple.com/app/replay-studio/id6755855126" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Download on App Store</a>
-            </div>
-            <div class="buttons">
-                <a href="privacy.html" class="btn btn-primary">Privacy Policy</a>
-                <a href="terms.html" class="btn btn-secondary">Terms of Service</a>
-            </div>
+
+        <section class="faq faq-home">
+            <h2 class="section-title">Before you download</h2>
+            <details open>
+                <summary>Is this an Instagram client?</summary>
+                <p>No. It cannot like, post, or log in. It only reads the data download Instagram provides in Accounts Center.</p>
+            </details>
+            <details>
+                <summary>Where does the ZIP go?</summary>
+                <p>On iPhone, into Replay’s local storage. In the browser preview, into memory on your computer. Not to Eridian Labs servers.</p>
+            </details>
+            <details>
+                <summary>What if my archive is huge?</summary>
+                <p>Use the iPhone app. The browser preview caps very large ZIPs so a laptop tab does not fall over.</p>
+            </details>
         </section>
     </main>
-    
+
     <footer>
         <div class="footer-content">
             <div class="footer-links">
                 <a href="mailto:support@eridianlabs.org" class="footer-link">support@eridianlabs.org</a>
-                <a href="https://github.com/EridianLabs/Replay" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+                <a href="guide/" class="footer-link">Export guide</a>
+                <a href="preview/" class="footer-link">Browser preview</a>
+                <a href="privacy.html" class="footer-link">Privacy Policy</a>
+                <a href="terms.html" class="footer-link">Terms of Service</a>
+                <a href="https://github.com/EridianLabs/Replay" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
-            <p class="footer-copyright">© Replay 2025</p>
-            <p class="footer-brand">Built with ❤️ by Eridian Labs</p>
+            <p class="footer-copyright">© Replay 2026</p>
+            <p class="footer-brand">Built by Eridian Labs Ltd · Not affiliated with Instagram or Meta</p>
         </div>
     </footer>
 </body>

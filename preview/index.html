@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview your Instagram archive in the browser — Replay Studio</title>
+    <meta name="description" content="Drop your Instagram data-download ZIP here. Replay opens posts and stories in this browser. Nothing is uploaded. Get the iPhone app for the full offline timeline.">
+    <link rel="canonical" href="https://eridianlabs.github.io/Replay/preview/">
+    <meta property="og:title" content="Preview your Instagram archive — Replay Studio">
+    <meta property="og:description" content="Open Instagram’s official ZIP in your browser. Files stay on your device.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eridianlabs.github.io/Replay/preview/">
+    <meta property="og:image" content="https://eridianlabs.github.io/Replay/assets/replay-icon.png">
+    <meta name="apple-itunes-app" content="app-id=6755855126">
+    <link rel="icon" type="image/png" href="../assets/favicon.png?v=3">
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../" class="nav-logo">
+                <img src="../assets/replay-icon.png?v=3" alt="Replay Studio" class="nav-icon">
+                <span class="nav-logo-text">Replay Studio</span>
+            </a>
+            <div class="nav-links">
+                <a href="../" class="nav-link">Home</a>
+                <a href="../guide/" class="nav-link">Export</a>
+                <a href="./" class="nav-link active">Preview</a>
+                <a href="../privacy.html" class="nav-link">Privacy</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="hero-content">
+            <p class="eyebrow">Local preview · nothing uploaded</p>
+            <h1>Open the ZIP on this device</h1>
+            <p class="tagline">Use Instagram’s official data download. Replay reads posts and stories in your browser, then you can keep the same archive in the iPhone app.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="preview-tool">
+            <div id="drop" class="dropzone" role="button" tabindex="0" aria-label="Choose an Instagram archive ZIP">
+                <input id="file" type="file" accept=".zip,application/zip" hidden>
+                <p class="drop-title">Drop your Instagram ZIP here</p>
+                <p class="drop-copy">Or click to choose the file Instagram prepared. JSON export works best. Direct messages are skipped.</p>
+            </div>
+            <p id="status" class="status" hidden></p>
+            <div id="results" class="preview-results" hidden>
+                <div id="stats" class="preview-stats"></div>
+                <p id="empty" class="drop-copy" hidden>No posts or stories found. When you export from Instagram, choose JSON — not HTML — and include posts and stories.</p>
+                <div id="grid" class="memory-grid"></div>
+            </div>
+            <div id="preview-cta" class="preview-app-cta" hidden>
+                <h2>Keep the whole archive on your iPhone</h2>
+                <p>This page is a quick look. Replay Studio imports the same ZIP offline, with a timeline, search, and optional Replay+ iCloud backup billed through Apple.</p>
+                <a class="btn btn-primary" data-app-store href="https://apps.apple.com/app/id6755855126">Get Replay on the App Store</a>
+                <a class="btn btn-secondary" href="../guide/">How to export from Instagram</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="mailto:support@eridianlabs.org" class="footer-link">support@eridianlabs.org</a>
+                <a href="../privacy.html" class="footer-link">Privacy</a>
+                <a href="../terms.html" class="footer-link">Terms</a>
+            </div>
+            <p class="footer-copyright">© Replay 2026</p>
+            <p class="footer-brand">Not affiliated with Instagram or Meta. Built by Eridian Labs Ltd</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+    <script src="../assets/archive-parser.js"></script>
+    <script src="./preview.js"></script>
+</body>
+</html>

@@ -6,7 +6,7 @@ Replay ("the App") is an iOS application that lets users import and browse their
 
 ## 1. Description of Service
 
-Replay enables importing and viewing personal Instagram archive content. Replay is not affiliated with Instagram or Meta.
+Replay enables importing and viewing personal Instagram archive content, including an optional in-browser ZIP preview on this website. Replay is not affiliated with Instagram or Meta.
 
 ## 2. User Responsibilities
 

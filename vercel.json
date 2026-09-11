@@ -20,6 +20,14 @@
       "dest": "/terms.html"
     },
     {
+      "src": "/guide",
+      "dest": "/guide/index.html"
+    },
+    {
+      "src": "/preview",
+      "dest": "/preview/index.html"
+    },
+    {
       "src": "/(.*)",
       "dest": "/$1"
     }
