@@ -1,83 +1,61 @@
 # Privacy Policy
 
-_Last updated: November 2025_
+_Last updated: 12 September 2026_
 
-Replay ("the App") is an iOS application that enables users to import, view, and organise their personal Instagram Data Archive entirely offline. This Privacy Policy explains how Replay handles data.
+Replay ("the App") is a free iOS application from Eridian Labs Ltd. It lets you import an official Instagram data export and capture new photos or videos into a private timeline on this device.
 
-Replay is built with privacy as a core principle. Your data remains on your device, unless you explicitly choose to use Replay+ CloudKit backup features.
+Replay does not create an account. Replay does not run a cloud backup. The live App Store listing states: everything stays on your device.
 
-## 1. Information We Collect
+## 1. Information we process on your device
 
-Replay collects no personal data by default. The App processes only the information you choose to import.
+Replay does not collect personal data on Eridian Labs servers. The App reads only what you choose to open or capture on this iPhone.
 
-### 1.1 Instagram Archive Data
+### 1.1 Instagram archive
 
-If you import your Instagram Data Archive ZIP, Replay reads and displays the content locally on your device.
+If you import an official Instagram data-export ZIP, Replay reads it locally. That file may include photos, videos, stories, captions, timestamps, and profile fields you exported. Replay does not upload the ZIP or its contents to us.
 
-This may include:
+### 1.2 Camera and photo library
 
-- Photos, videos, stories
-- Captions and metadata
-- Profile information
-- Messages (if included)
+If you take a photo or record a video in Replay, that media is stored in the App’s local archive on this device. Replay does not upload captures to Eridian Labs.
 
-Replay does not upload, transmit, or share this data unless you enable Replay+ Cloud Backup.
+### 1.3 Notifications and widgets
 
-### 1.2 CloudKit (Replay+)
+If you enable On This Day reminders or the Home Screen widget, iOS delivers those locally. Replay does not send those reminders through our servers.
 
-If you subscribe to Replay+, you may choose to back up your imported content to your personal iCloud using CloudKit.
+### 1.4 Diagnostics
 
-CloudKit data is:
+If you share crash reports with Apple, Apple may provide anonymised logs. Replay does not operate its own analytics or advertising SDK.
 
-- Stored only in your private iCloud container
-- Accessible only to your Apple ID
-- Not accessible to the developer
+## 2. How that data is used
 
-### 1.3 Diagnostics (Optional)
+On this device only, Replay uses imported and captured media to show a timeline, stories, year jumps, On This Day, and search. We do not sell data. We do not run ads.
 
-If enabled, Apple may provide anonymised crash logs. Replay does not send or store diagnostic data directly.
+## 3. Third-party services
 
-## 2. How Your Data Is Used
+The App is distributed through the Apple App Store. Opening your Instagram export happens on your device after you download the ZIP from Instagram yourself. Replay is not affiliated with Instagram or Meta.
 
-Replay uses your imported content to:
+There is no Replay+ subscription and no CloudKit backup in the current App Store listing. If that changes, this policy will be updated before we claim it.
 
-- Display your archive
-- Support search and browsing
-- Handle backups/restore
+## 4. Your choices
 
-Replay does not collect analytics, share data, or sell data.
+Delete imported or captured items in the App, or uninstall Replay, to remove the local archive. You can turn off notifications in iOS Settings.
 
-## 3. Third-Party Services
+## 5. Children
 
-Replay uses:
+Replay is rated 4+ and is not directed at children under 13.
 
-- Apple CloudKit
-- Apple StoreKit for subscriptions
+## 6. Changes
 
-No advertising SDKs or external analytics.
-
-## 4. Your Choices
-
-You can delete your data, remove the App, disable iCloud, or cancel Replay+ at any time.
-
-## 5. Children's Privacy
-
-Replay is not targeted at children under 13.
-
-## 6. Policy Changes
-
-Updates will appear on this page.
+Updates will appear on this page and at https://eridianlabs.github.io/Replay/privacy.html
 
 ## 7. Contact
 
 support@eridianlabs.org
 
-Replay is developed by Eridian Labs.
+Eridian Labs Ltd
 
-## 8. Data Retention
+## 8. Retention
 
-Replay does not retain any user data. All data remains on the user's device or in their private iCloud if they enable Replay+ Cloud Backup. Users may delete their data at any time by removing it from the App or uninstalling the App.
+Eridian Labs does not retain your archive. It lives on your iPhone until you delete it or uninstall the App.
 
----
-
-Replay complies with applicable data protection principles, including GDPR guidelines around data minimisation and user control.
+Replay follows data-minimisation principles: we do not take a copy of your photos.

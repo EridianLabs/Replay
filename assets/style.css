@@ -221,7 +221,16 @@ h1 {
     max-width: 600px;
     margin: 28px auto 0;
     line-height: 1.6;
-    font-weight: 400;
+}
+
+.hero-actions {
+    margin-top: 36px;
+}
+
+.hero-meta {
+    margin-top: 16px;
+    font-size: 14px;
+    color: var(--text-secondary);
 }
 
 /* Main Content */
@@ -334,6 +343,83 @@ main {
 .app-preview {
     background: var(--bg-tint);
     padding: 120px 20px;
+}
+
+.screenshot-row {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 8px 4px 16px;
+    scroll-snap-type: x mandatory;
+}
+
+.phone-frame {
+    flex: 0 0 auto;
+    margin: 0;
+    scroll-snap-align: start;
+    background: #111;
+    border-radius: 28px;
+    padding: 10px;
+    box-shadow: var(--shadow-lg);
+}
+
+.phone-frame img {
+    display: block;
+    width: 196px;
+    height: auto;
+    border-radius: 18px;
+    background: #000;
+}
+
+.howto-section {
+    background: var(--bg-white);
+    padding: 80px 20px 40px;
+}
+
+.howto-steps {
+    list-style: none;
+    max-width: 720px;
+    margin: 0 auto 48px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.howto-steps li {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.howto-num {
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--gradient-light);
+    color: #fff;
+    font-weight: 600;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.howto-steps h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    letter-spacing: -0.3px;
+}
+
+.howto-steps p {
+    color: var(--text-secondary);
+    font-size: 17px;
 }
 
 .preview-container {
@@ -571,6 +657,7 @@ footer {
     
     .features-section,
     .app-preview,
+    .howto-section,
     .buttons-section {
         padding: 80px 20px;
     }

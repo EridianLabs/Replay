@@ -1,27 +1,21 @@
 # Replay
 
-Replay is an iOS app that lets you import, view, and preserve your full Instagram archive — posts, stories, videos, and moments — entirely offline, privately, and beautifully organised.
+Replay is a free iOS app that rebuilds a private photo timeline from an official Instagram data export — and lets you keep capturing on the same device. No account. No cloud.
 
-## 📄 Legal & Documentation
+## App Store
 
-This repository contains the public web page and legal documentation for Replay:
+[Replay – Private Photo Archive](https://apps.apple.com/app/id6755855126) · free · iOS 17.0+ · version 1.3
 
-- **Web Page:** [index.html](./index.html) - Landing page for the Replay app
-- **Privacy Policy:** [privacy.md](./privacy.md) - Privacy policy and data handling information
-- **Terms of Service:** [terms.md](./terms.md) - Terms of service and usage agreement
+The current listing does not show an in-app purchase. Do not invent a Replay+ price.
 
-## 🌐 Website
+## Website
 
-The web page is hosted via GitHub Pages at: https://eridianlabs.github.io/Replay/
+Public site (GitHub Pages): https://eridianlabs.github.io/Replay/
 
-## 📬 Support
+- [Home](./index.html)
+- [Privacy Policy](./privacy.html)
+- [Terms of Service](./terms.html)
 
-For support inquiries, please contact: support@eridianlabs.org
+## Support
 
-## 📱 App Store
-
-Download Replay on the App Store: [Replay Studio](https://apps.apple.com/app/replay-studio/id6755855126)
-
----
-
-Thanks for checking out Replay!
+support@eridianlabs.org
