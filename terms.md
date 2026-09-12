@@ -1,60 +1,43 @@
 # Terms of Service
 
-_Last updated: November 2025_
+_Last updated: 12 September 2026_
 
-Replay ("the App") is an iOS application that lets users import and browse their Instagram Data Archive offline. By using the App, you agree to the following Terms.
+Replay ("the App") is a free iOS application from Eridian Labs Ltd. It lets you import an official Instagram data export and capture new photos or videos into a private timeline on this device. By using the App, you agree to these Terms.
 
-## 1. Description of Service
+## 1. Description of service
 
-Replay enables importing and viewing personal Instagram archive content. Replay is not affiliated with Instagram or Meta.
+Replay rebuilds a local timeline from an export you provide, and can add new photos or videos you capture in the App. Replay is not affiliated with Instagram or Meta. Replay does not log into Instagram and does not fetch or change your Instagram account.
 
-## 2. User Responsibilities
+## 2. User responsibilities
 
-- Only import archives belonging to you
-- You are responsible for your content
-- Replay does not fetch or modify Instagram data
+- Only import an archive that belongs to you
+- You are responsible for the content you import or capture
+- You must follow Instagram’s and Apple’s rules when you request an export or use the camera
 
-## 3. Replay+ Subscription
+## 3. Price
 
-Replay+ offers additional premium features via StoreKit.
+The App is free on the App Store. The current listing does not offer an in-app purchase or subscription. If Apple later shows one, billing is handled by Apple.
 
-### 3.1 Billing
+## 4. Data handling
 
-Handled entirely by Apple.
+Replay stores imported and captured content on this device. There is no Replay cloud and no developer-accessible backup. See the Privacy Policy: https://eridianlabs.github.io/Replay/privacy.html
 
-### 3.2 Cancellation
+## 5. Intellectual property
 
-Manage via Settings → Apple ID → Subscriptions.
+App code, design, and branding belong to Eridian Labs Ltd. Your photos remain yours.
 
-### 3.3 Refunds
+## 6. Limitation of liability
 
-Handled solely by Apple.
-
-## 4. Data Handling
-
-Replay stores imported content locally unless CloudKit backup is enabled.
-
-Privacy Policy link:
-
-https://eridianlabs.github.io/Replay/privacy
-
-## 5. Intellectual Property
-
-App code, design, and branding belong to the developer.
-
-## 6. Limitation of Liability
-
-Replay is provided "as is," without warranties. Developer is not liable for data loss or damages.
+Replay is provided “as is,” without warranties. Eridian Labs Ltd is not liable for data loss, export-link expiry, or damages arising from use of the App.
 
 ## 7. Termination
 
-Deleting the App removes all local data.
+Deleting the App removes the local archive from that device.
 
-## 8. Changes to Terms
+## 8. Changes
 
-Updates will be reflected in this repository.
+Updates will be reflected in this repository and on the GitHub Pages site.
 
 ## 9. Contact
 
-support@replay.app
-
+support@eridianlabs.org
