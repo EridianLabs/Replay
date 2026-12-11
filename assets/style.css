@@ -192,6 +192,8 @@ header {
     height: 160px;
     object-fit: contain;
     object-position: center;
+    border-radius: 36px;
+    box-shadow: var(--shadow-md);
 }
 
 h1 {

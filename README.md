@@ -1,27 +1,12 @@
-# Replay
+# Replay: On This Day
 
-Replay is an iOS app that lets you import, view, and preserve your full Instagram archive — posts, stories, videos, and moments — entirely offline, privately, and beautifully organised.
+Replay is an iOS app that shows the photos you took on today's date, in every year before. Turn them into a video, share them as a story, and optionally add your Instagram archive. Everything stays on your iPhone.
 
-## 📄 Legal & Documentation
+This repository hosts the app's website (GitHub Pages): https://eridianlabs.github.io/Replay/
 
-This repository contains the public web page and legal documentation for Replay:
+- [Privacy Policy](https://eridianlabs.github.io/Replay/privacy)
+- [Terms of Service](https://eridianlabs.github.io/Replay/terms)
+- Support: support@eridianlabs.org
+- App Store: https://apps.apple.com/app/id6755855126
 
-- **Web Page:** [index.html](./index.html) - Landing page for the Replay app
-- **Privacy Policy:** [privacy.md](./privacy.md) - Privacy policy and data handling information
-- **Terms of Service:** [terms.md](./terms.md) - Terms of service and usage agreement
-
-## 🌐 Website
-
-The web page is hosted via GitHub Pages at: https://eridianlabs.github.io/Replay/
-
-## 📬 Support
-
-For support inquiries, please contact: support@eridianlabs.org
-
-## 📱 App Store
-
-Download Replay on the App Store: [Replay Studio](https://apps.apple.com/app/replay-studio/id6755855126)
-
----
-
-Thanks for checking out Replay!
+© 2026 Eridian Labs Ltd
